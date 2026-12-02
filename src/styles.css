@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1d2433;
+  color: #eef1f7;
+  font-family: system-ui, 'Segoe UI', sans-serif;
+}
+
+.app {
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.help {
+  margin-top: 12px;
+  color: #a9b3c7;
+}
+
+.game {
+  position: relative;
+  display: inline-block;
+  border: 4px solid #0f1420;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.game canvas {
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: rgba(10, 14, 24, 0.7);
+}
+
+.overlay h2 {
+  margin: 0;
+  font-size: 44px;
+}
+
+.overlay.win h2 {
+  color: #7ee07e;
+}
+
+.overlay.lose h2 {
+  color: #ff6b6b;
+}
+
+.overlay button {
+  font-size: 18px;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  background: #ffcf4a;
+  color: #1d2433;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.overlay button:hover {
+  background: #ffe08a;
+}
